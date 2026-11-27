@@ -6,7 +6,7 @@ The book is live at https://mystics-book.vercel.app (`launched: true`). All 89 e
 
 1. **Verdict lines.** One line per chapter, written by the AI and still to be rewritten in the author's voice.
 2. **Part introductions.** The 13 introductions are marked review until the author rewrites them.
-3. **Epilogue ranking.** The ranking of the five innovations (Aurobindo, J. Krishnamurti, Ambedkar, Dayananda Saraswati, Iqbal) and the near-miss placements are the author's call. The graph figures in the Epilogue were recomputed on 8 November 2026 (343 names, 442 edges) with `python3 scripts/graph-stats.py`; rerun it if the graph changes.
+3. **Epilogue ranking.** The ranking of the five innovations (Aurobindo, J. Krishnamurti, Ambedkar, Dayananda Saraswati, Iqbal) is the author's call. The near-miss placements are settled: K. C. Bhattacharyya, Dada Lekhraj and Gopi Krishna stay below the five (author decision, 27 November 2026; the Epilogue text already says so). The graph figures in the Epilogue were recomputed on 8 November 2026 (343 names, 442 edges) with `python3 scripts/graph-stats.py`; rerun it if the graph changes.
 
 ## Closed
 
